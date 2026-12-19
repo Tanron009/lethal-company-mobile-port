@@ -1,0 +1,8 @@
+*.apk
+*.keystore
+duckdns.txt
+connect.txt
+connect_lan.txt
+connect_remote.txt
+mods_backup/
+*.jar

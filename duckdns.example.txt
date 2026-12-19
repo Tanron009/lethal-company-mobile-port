@@ -1,0 +1,2 @@
+domain=your-duckdns-name
+token=your-duckdns-token
